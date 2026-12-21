@@ -12,6 +12,7 @@ A curated list of awesome Kotlin MVI libraries, projects, articles and resources
 
 ## Library
 
+- [Actron](https://github.com/roman-n1/actron)
 - [Mavericks](https://github.com/airbnb/mavericks)
 - [MVIKotlin](https://github.com/badoo/MVIKotlin)
 - [Orbit Multiplatform](https://github.com/orbit-mvi/orbit-mvi)
